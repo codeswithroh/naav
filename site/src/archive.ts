@@ -1,14 +1,15 @@
-import { chance, createChannel, isRoman, letters, locate, preparePage, search, spell } from '@naav/search'
+import { chance, createChannel, isRoman, letters, locate, preparePage, scorePage, spell } from '@naav/search'
 import type { Box, Calibration, ChannelData, Page, SpellingModel } from '@naav/search'
 import data from './index.json'
 
 interface Passage extends Page {
   lines: Box[]
   expert: string
+  fold: number
 }
 
 interface Archive {
-  channel: ChannelData
+  channels: ChannelData[]
   calibration: Calibration
   spellings: SpellingModel
   pages: Passage[]
@@ -26,14 +27,13 @@ export interface Finding {
 }
 
 const archive = data as unknown as Archive
-const channel = createChannel(archive.channel)
-const prepared = archive.pages.map(preparePage)
-const byId = new Map(archive.pages.map(page => [page.id, page]))
+const channels = archive.channels.map(createChannel)
+const prepared = archive.pages.map(page => ({ passage: page, page: preparePage(page) }))
 
 export const passages = archive.pages
 export const suggestions = archive.suggestions
 
-export const imageOf = (passage: Passage) => `/passages/${passage.id}`
+export const imageOf = (passage: Passage) => `/passages/${passage.id.replace(/\.\w+$/, '.webp')}`
 
 export const VERDICTS: Record<Verdict, { label: string; advice: string }> = {
   likely: { label: 'Likely', advice: 'Take this one to a Modi reader first.' },
@@ -54,9 +54,12 @@ const cut = (text: string, start: number, end: number) => {
 export const spellingsFor = (query: string): string[] =>
   isRoman(query) ? spell(query, archive.spellings).map(s => s.text) : letters(query).length ? [query.trim()] : []
 
-export const find = (name: string): Finding[] =>
-  search(name, prepared, channel).map(hit => {
-    const passage = byId.get(hit.id)!
+export const find = (name: string): Finding[] => {
+  const query = letters(name)
+  const hits = prepared
+    .map(({ passage, page }) => ({ passage, hit: scorePage(query, page, channels[passage.fold]) }))
+    .sort((a, b) => b.hit.score - a.hit.score)
+  return hits.map(({ passage, hit }) => {
     const { text } = passage.readings[hit.reading]
     const value = chance(hit.score, archive.calibration)
     return {
@@ -67,3 +70,4 @@ export const find = (name: string): Finding[] =>
       reading: cut(text, hit.span.start, hit.span.end),
     }
   })
+}

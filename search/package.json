@@ -6,7 +6,7 @@
   "exports": "./src/index.ts",
   "scripts": {
     "test": "node --test test/*.test.ts",
-    "evaluate": "node src/cli/evaluate.ts ../data/baseline/public-model-readings.json ../data/names.json ../data/baseline/name-search.json"
+    "evaluate": "node src/cli/evaluate.ts ../data/baseline/public-model-readings-clean.json ../data/names.json ../data/baseline/name-search-clean.json"
   },
   "license": "MIT"
 }

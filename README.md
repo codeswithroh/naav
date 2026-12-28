@@ -13,16 +13,20 @@ npm run dev
 
 ## Measure it
 
-`npm run evaluate` searches 122 personal names across 204 held-out passages, using the public model's readings.
+`npm run evaluate` searches 106 personal names across 173 passages, using the public model's readings.
 
 | Search | Right passage in the top 5 |
 |---|---|
-| Exact text | 36% |
-| Fuzzy text | 68% |
-| Naav | 72% |
+| Exact text | 35% |
+| Fuzzy text | 71% |
+| Naav | 76% |
 
-Naav's lead over fuzzy search is 1 to 7 points (90% interval). These are short passages, not full pages, and a larger archive is harder: the same test on 102 passages gives 79%.
+Naav's lead over fuzzy search is 2 to 10 points (90% interval).
+
+- These are short passages, not full pages.
+- A larger archive is harder. Each doubling costs about 5 points.
+- The public model was tested on 204 passages, but 31 of them have a near copy in its training data. They are left out here. Without them its character error is 34.3%, not 33.2%.
 
 ## Sources
 
-Passages come from [MoDeTrans](https://huggingface.co/datasets/historyHulk/MoDeTrans) (MIT). The 30 shown here and the baseline readings were taken from the public model's repository (MIT).
+Passages come from [MoDeTrans](https://huggingface.co/datasets/historyHulk/MoDeTrans) (MIT). The baseline readings were taken from the public model's repository (MIT).

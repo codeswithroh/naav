@@ -1,7 +1,3 @@
-import argparse
-import json
-from pathlib import Path
-
 import numpy as np
 from PIL import Image
 
@@ -45,16 +41,3 @@ def find_lines(image: Image.Image) -> list[Box]:
             left, right = np.percentile(columns, [0.5, 99.5])
             boxes.append((left / width, top / height, (right - left) / width, (bottom - top) / height))
     return [tuple(round(float(value), 4) for value in box) for box in boxes]
-
-
-def main() -> None:
-    parser = argparse.ArgumentParser()
-    parser.add_argument("images", type=Path)
-    parser.add_argument("out", type=Path)
-    args = parser.parse_args()
-    lines = {path.name: find_lines(Image.open(path)) for path in sorted(args.images.glob("*.jpg"))}
-    args.out.write_text(json.dumps(lines, indent=1) + "\n")
-
-
-if __name__ == "__main__":
-    main()

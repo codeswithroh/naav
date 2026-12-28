@@ -6,7 +6,7 @@ license = "MIT"
 dependencies = ["pillow", "numpy"]
 
 [project.optional-dependencies]
-gpu = ["torch", "transformers>=5", "peft", "accelerate", "datasets"]
+gpu = ["torch", "transformers>=5", "peft", "accelerate", "datasets", "flash-linear-attention"]
 dev = ["pytest"]
 
 [build-system]
