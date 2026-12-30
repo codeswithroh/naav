@@ -1,6 +1,8 @@
 import { MagnifyingGlass, X } from '@phosphor-icons/react'
+import type { RefObject } from 'react'
 
 interface Props {
+  input: RefObject<HTMLInputElement | null>
   query: string
   onQuery: (query: string) => void
   spellings: string[]
@@ -17,11 +19,12 @@ const Chips = ({ names, chosen, onChoose }: { names: string[]; chosen?: string; 
   </>
 )
 
-export const SearchBar = ({ query, onQuery, spellings, chosen, onChoose, examples }: Props) => (
+export const SearchBar = ({ input, query, onQuery, spellings, chosen, onChoose, examples }: Props) => (
   <div className="search">
     <label className="field">
       <MagnifyingGlass size={26} weight="bold" aria-hidden />
       <input
+        ref={input}
         value={query}
         onChange={event => onQuery(event.target.value)}
         placeholder="Bhosale or भोसले"

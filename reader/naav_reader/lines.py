@@ -36,8 +36,9 @@ def find_lines(image: Image.Image) -> list[Box]:
     boxes = []
     for peak in peaks:
         top, bottom = max(0, peak - int(pitch * 0.3)), min(height, peak + int(pitch * 0.68))
-        columns = np.flatnonzero(ink[top:bottom].sum(axis=0) >= 2)
+        hanging = ink[min(bottom - 1, peak + max(4, int(pitch * 0.12))) : bottom]
+        columns = np.flatnonzero(hanging.sum(axis=0) >= max(3, pitch // 25))
         if columns.size > width * 0.08:
-            left, right = np.percentile(columns, [0.5, 99.5])
+            left, right = np.percentile(columns, [0.3, 99.7])
             boxes.append((left / width, top / height, (right - left) / width, (bottom - top) / height))
     return [tuple(round(float(value), 4) for value in box) for box in boxes]

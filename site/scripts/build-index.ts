@@ -31,7 +31,11 @@ const judged = examples.flatMap((e, i) => {
   return names.map(name => ({ score: scorePage(letters(name), page, usable[foldOf(i)]).score, right: truth.includes(squash(name)) }))
 })
 
+const { people } = load<{ people: Record<string, unknown> }>('data/baseline/name-search-clean.json')
+const passagesTested = load<{ examples: Example[] }>('data/baseline/public-model-readings-clean.json').examples.length
+
 const index = {
+  results: { ...people, passages: passagesTested },
   channels,
   calibration: calibrate(judged),
   spellings: learnSpellings(examples.flatMap(e => e.ground_truth.split(/\s+/)), names),

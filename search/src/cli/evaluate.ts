@@ -45,7 +45,7 @@ for (const [set, names] of Object.entries(sets)) {
   const graded = Object.fromEntries(Object.entries(methods).map(([method, rank]) => [method, grade(present, rank)]))
   const hits = (method: string) => graded[method].map(r => r.hit[5])
   const gap = bootstrapGap(hits('naav'), hits('fuzzy'))
-  report[set] = { ...Object.fromEntries(Object.entries(graded).map(([m, r]) => [m, summarize(r, CUTS)])), leadOverFuzzy90: gap }
+  report[set] = { ...Object.fromEntries(Object.entries(graded).map(([m, r]) => [m, summarize(r, CUTS)])), leadOverFuzzy90: gap, tried: graded.naav.map((r, i) => ({ name: r.name, naav: r.hit[5] >= 0.5, fuzzy: graded.fuzzy[i].hit[5] >= 0.5 })) }
   console.log(`\n${set}: ${present.length} names, ${pages.length} passages, lead over fuzzy (90%): ${gap.map(g => (g * 100).toFixed(1)).join(' to ')}`)
   for (const [method, results] of Object.entries(graded)) {
     const { hit, recall } = summarize(results, CUTS)

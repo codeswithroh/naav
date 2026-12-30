@@ -42,6 +42,188 @@
     "leadOverFuzzy90": [
       0.004400368737936795,
       0.15065989890551296
+    ],
+    "tried": [
+      {
+        "name": "नगरकर",
+        "naav": true,
+        "fuzzy": true
+      },
+      {
+        "name": "निंबालकर",
+        "naav": true,
+        "fuzzy": true
+      },
+      {
+        "name": "जेधे",
+        "naav": true,
+        "fuzzy": true
+      },
+      {
+        "name": "मोरे",
+        "naav": true,
+        "fuzzy": true
+      },
+      {
+        "name": "बादल",
+        "naav": true,
+        "fuzzy": true
+      },
+      {
+        "name": "घुले",
+        "naav": false,
+        "fuzzy": false
+      },
+      {
+        "name": "देवधर",
+        "naav": false,
+        "fuzzy": false
+      },
+      {
+        "name": "गुजर",
+        "naav": true,
+        "fuzzy": true
+      },
+      {
+        "name": "लिंगरस",
+        "naav": false,
+        "fuzzy": false
+      },
+      {
+        "name": "चंदरस",
+        "naav": true,
+        "fuzzy": false
+      },
+      {
+        "name": "भिडे",
+        "naav": true,
+        "fuzzy": true
+      },
+      {
+        "name": "आपटे",
+        "naav": false,
+        "fuzzy": false
+      },
+      {
+        "name": "दलवी",
+        "naav": true,
+        "fuzzy": true
+      },
+      {
+        "name": "पेडांबकर",
+        "naav": true,
+        "fuzzy": true
+      },
+      {
+        "name": "बडकर",
+        "naav": true,
+        "fuzzy": true
+      },
+      {
+        "name": "पिसाल",
+        "naav": true,
+        "fuzzy": true
+      },
+      {
+        "name": "नलवड",
+        "naav": true,
+        "fuzzy": true
+      },
+      {
+        "name": "मांडरे",
+        "naav": true,
+        "fuzzy": true
+      },
+      {
+        "name": "बैलभोर",
+        "naav": true,
+        "fuzzy": true
+      },
+      {
+        "name": "जोसी",
+        "naav": true,
+        "fuzzy": true
+      },
+      {
+        "name": "जोशी",
+        "naav": false,
+        "fuzzy": false
+      },
+      {
+        "name": "आगाशे",
+        "naav": true,
+        "fuzzy": true
+      },
+      {
+        "name": "पारसनीस",
+        "naav": true,
+        "fuzzy": false
+      },
+      {
+        "name": "डेगले",
+        "naav": true,
+        "fuzzy": false
+      },
+      {
+        "name": "रास्ते",
+        "naav": false,
+        "fuzzy": false
+      },
+      {
+        "name": "मेहेंदळे",
+        "naav": true,
+        "fuzzy": true
+      },
+      {
+        "name": "पोतदार",
+        "naav": true,
+        "fuzzy": true
+      },
+      {
+        "name": "डुबल",
+        "naav": true,
+        "fuzzy": true
+      },
+      {
+        "name": "मुढे",
+        "naav": false,
+        "fuzzy": false
+      },
+      {
+        "name": "खाडेकर",
+        "naav": true,
+        "fuzzy": true
+      },
+      {
+        "name": "पाणसारा",
+        "naav": true,
+        "fuzzy": true
+      },
+      {
+        "name": "ब्रह्मे",
+        "naav": false,
+        "fuzzy": false
+      },
+      {
+        "name": "ओकबोटे",
+        "naav": true,
+        "fuzzy": true
+      },
+      {
+        "name": "येकबोटे",
+        "naav": true,
+        "fuzzy": true
+      },
+      {
+        "name": "जोहार",
+        "naav": false,
+        "fuzzy": false
+      },
+      {
+        "name": "सावंत",
+        "naav": false,
+        "fuzzy": false
+      }
     ]
   },
   "given": {
@@ -87,6 +269,358 @@
     "leadOverFuzzy90": [
       0.015249818623847482,
       0.09161308125566966
+    ],
+    "tried": [
+      {
+        "name": "कचेस्वर",
+        "naav": true,
+        "fuzzy": true
+      },
+      {
+        "name": "सिधेश्वर",
+        "naav": true,
+        "fuzzy": true
+      },
+      {
+        "name": "चिमणाजी",
+        "naav": true,
+        "fuzzy": true
+      },
+      {
+        "name": "त्रिंबकजी",
+        "naav": true,
+        "fuzzy": false
+      },
+      {
+        "name": "रघुनाथ",
+        "naav": true,
+        "fuzzy": true
+      },
+      {
+        "name": "गंगाधर",
+        "naav": true,
+        "fuzzy": true
+      },
+      {
+        "name": "भास्कर",
+        "naav": false,
+        "fuzzy": false
+      },
+      {
+        "name": "नारायेण",
+        "naav": true,
+        "fuzzy": true
+      },
+      {
+        "name": "नारायण",
+        "naav": true,
+        "fuzzy": true
+      },
+      {
+        "name": "जनार्दन",
+        "naav": true,
+        "fuzzy": true
+      },
+      {
+        "name": "कुमाजी",
+        "naav": false,
+        "fuzzy": false
+      },
+      {
+        "name": "कोंडाजी",
+        "naav": true,
+        "fuzzy": true
+      },
+      {
+        "name": "मल्हार",
+        "naav": true,
+        "fuzzy": true
+      },
+      {
+        "name": "पातजी",
+        "naav": false,
+        "fuzzy": false
+      },
+      {
+        "name": "हासाजी",
+        "naav": true,
+        "fuzzy": true
+      },
+      {
+        "name": "बापुजी",
+        "naav": true,
+        "fuzzy": true
+      },
+      {
+        "name": "बळवंतराव",
+        "naav": true,
+        "fuzzy": true
+      },
+      {
+        "name": "माधवराव",
+        "naav": true,
+        "fuzzy": true
+      },
+      {
+        "name": "बालाजी",
+        "naav": true,
+        "fuzzy": true
+      },
+      {
+        "name": "बाजीराव",
+        "naav": true,
+        "fuzzy": true
+      },
+      {
+        "name": "सदासिव",
+        "naav": false,
+        "fuzzy": false
+      },
+      {
+        "name": "भिकाजी",
+        "naav": true,
+        "fuzzy": true
+      },
+      {
+        "name": "लिंगोजी",
+        "naav": false,
+        "fuzzy": false
+      },
+      {
+        "name": "गिरमाजी",
+        "naav": true,
+        "fuzzy": true
+      },
+      {
+        "name": "नरसिंगराव",
+        "naav": true,
+        "fuzzy": true
+      },
+      {
+        "name": "जिवाजी",
+        "naav": true,
+        "fuzzy": true
+      },
+      {
+        "name": "हिरोजी",
+        "naav": true,
+        "fuzzy": true
+      },
+      {
+        "name": "अंताजीराव",
+        "naav": true,
+        "fuzzy": true
+      },
+      {
+        "name": "धोंडजीराव",
+        "naav": true,
+        "fuzzy": true
+      },
+      {
+        "name": "रामचंद्र",
+        "naav": true,
+        "fuzzy": true
+      },
+      {
+        "name": "बलवंतराव",
+        "naav": true,
+        "fuzzy": true
+      },
+      {
+        "name": "दामोदर",
+        "naav": false,
+        "fuzzy": false
+      },
+      {
+        "name": "तिमाजीराव",
+        "naav": true,
+        "fuzzy": false
+      },
+      {
+        "name": "कान्होजी",
+        "naav": true,
+        "fuzzy": true
+      },
+      {
+        "name": "कृष्णाजी",
+        "naav": true,
+        "fuzzy": true
+      },
+      {
+        "name": "कावजी",
+        "naav": true,
+        "fuzzy": true
+      },
+      {
+        "name": "आबाजी",
+        "naav": true,
+        "fuzzy": true
+      },
+      {
+        "name": "वामनराव",
+        "naav": true,
+        "fuzzy": true
+      },
+      {
+        "name": "सुभानजी",
+        "naav": true,
+        "fuzzy": true
+      },
+      {
+        "name": "दौलतराव",
+        "naav": true,
+        "fuzzy": true
+      },
+      {
+        "name": "रामसेटी",
+        "naav": false,
+        "fuzzy": false
+      },
+      {
+        "name": "जानोजी",
+        "naav": true,
+        "fuzzy": true
+      },
+      {
+        "name": "जुलपुकारखान",
+        "naav": true,
+        "fuzzy": true
+      },
+      {
+        "name": "ईतकादखान",
+        "naav": true,
+        "fuzzy": true
+      },
+      {
+        "name": "सिवाजी",
+        "naav": true,
+        "fuzzy": true
+      },
+      {
+        "name": "शाहाजी",
+        "naav": true,
+        "fuzzy": true
+      },
+      {
+        "name": "परशराम",
+        "naav": true,
+        "fuzzy": true
+      },
+      {
+        "name": "वामनाजी",
+        "naav": true,
+        "fuzzy": true
+      },
+      {
+        "name": "धरणीधर",
+        "naav": true,
+        "fuzzy": true
+      },
+      {
+        "name": "दादाजी",
+        "naav": true,
+        "fuzzy": true
+      },
+      {
+        "name": "तुकोजी",
+        "naav": true,
+        "fuzzy": true
+      },
+      {
+        "name": "मोराजी",
+        "naav": true,
+        "fuzzy": true
+      },
+      {
+        "name": "तुलाजी",
+        "naav": true,
+        "fuzzy": true
+      },
+      {
+        "name": "प्रल्हाद",
+        "naav": false,
+        "fuzzy": false
+      },
+      {
+        "name": "खंडेराव",
+        "naav": false,
+        "fuzzy": false
+      },
+      {
+        "name": "चिंतामण",
+        "naav": false,
+        "fuzzy": false
+      },
+      {
+        "name": "बालोजी",
+        "naav": true,
+        "fuzzy": true
+      },
+      {
+        "name": "नीलकंठ",
+        "naav": false,
+        "fuzzy": false
+      },
+      {
+        "name": "पाताजी",
+        "naav": false,
+        "fuzzy": false
+      },
+      {
+        "name": "दत्तो",
+        "naav": false,
+        "fuzzy": false
+      },
+      {
+        "name": "भवानराव",
+        "naav": true,
+        "fuzzy": true
+      },
+      {
+        "name": "श्रीनिवासराव",
+        "naav": true,
+        "fuzzy": true
+      },
+      {
+        "name": "बाळाशास्त्री",
+        "naav": true,
+        "fuzzy": true
+      },
+      {
+        "name": "वासुदेवराव",
+        "naav": false,
+        "fuzzy": false
+      },
+      {
+        "name": "यशवंतराव",
+        "naav": true,
+        "fuzzy": true
+      },
+      {
+        "name": "लखमनसिग",
+        "naav": true,
+        "fuzzy": false
+      },
+      {
+        "name": "अबजलखान",
+        "naav": false,
+        "fuzzy": false
+      },
+      {
+        "name": "गंभीरराऊ",
+        "naav": true,
+        "fuzzy": true
+      },
+      {
+        "name": "नारायणराव",
+        "naav": true,
+        "fuzzy": true
+      },
+      {
+        "name": "भास्करभट",
+        "naav": true,
+        "fuzzy": true
+      }
     ]
   },
   "place": {
@@ -132,6 +666,118 @@
     "leadOverFuzzy90": [
       -0.0007905138339920903,
       0.12357168523176427
+    ],
+    "tried": [
+      {
+        "name": "वसंतगडी",
+        "naav": true,
+        "fuzzy": true
+      },
+      {
+        "name": "चाकण",
+        "naav": false,
+        "fuzzy": false
+      },
+      {
+        "name": "पुणे",
+        "naav": true,
+        "fuzzy": true
+      },
+      {
+        "name": "चिपळोणास",
+        "naav": false,
+        "fuzzy": false
+      },
+      {
+        "name": "पारनेर",
+        "naav": true,
+        "fuzzy": true
+      },
+      {
+        "name": "कान्हूर",
+        "naav": false,
+        "fuzzy": false
+      },
+      {
+        "name": "महाबलेश्वर",
+        "naav": false,
+        "fuzzy": false
+      },
+      {
+        "name": "शेगांव",
+        "naav": true,
+        "fuzzy": true
+      },
+      {
+        "name": "रोहिडा",
+        "naav": false,
+        "fuzzy": false
+      },
+      {
+        "name": "चांडोली",
+        "naav": false,
+        "fuzzy": false
+      },
+      {
+        "name": "नेवांसे",
+        "naav": true,
+        "fuzzy": true
+      },
+      {
+        "name": "जमखडी",
+        "naav": false,
+        "fuzzy": false
+      },
+      {
+        "name": "कुडाळ",
+        "naav": true,
+        "fuzzy": true
+      },
+      {
+        "name": "पंढरपुराकडे",
+        "naav": true,
+        "fuzzy": true
+      },
+      {
+        "name": "रत्नांगिरीस",
+        "naav": true,
+        "fuzzy": true
+      },
+      {
+        "name": "राजापूर",
+        "naav": true,
+        "fuzzy": false
+      },
+      {
+        "name": "विजापूरचे",
+        "naav": true,
+        "fuzzy": true
+      },
+      {
+        "name": "जळगांव",
+        "naav": true,
+        "fuzzy": true
+      },
+      {
+        "name": "मावळ",
+        "naav": true,
+        "fuzzy": true
+      },
+      {
+        "name": "धारवाड",
+        "naav": false,
+        "fuzzy": false
+      },
+      {
+        "name": "औंध",
+        "naav": false,
+        "fuzzy": false
+      },
+      {
+        "name": "चहोली",
+        "naav": false,
+        "fuzzy": false
+      }
     ]
   },
   "people": {
@@ -177,6 +823,538 @@
     "leadOverFuzzy90": [
       0.023240768522741866,
       0.09517811889213079
+    ],
+    "tried": [
+      {
+        "name": "नगरकर",
+        "naav": true,
+        "fuzzy": true
+      },
+      {
+        "name": "निंबालकर",
+        "naav": true,
+        "fuzzy": true
+      },
+      {
+        "name": "जेधे",
+        "naav": true,
+        "fuzzy": true
+      },
+      {
+        "name": "मोरे",
+        "naav": true,
+        "fuzzy": true
+      },
+      {
+        "name": "बादल",
+        "naav": true,
+        "fuzzy": true
+      },
+      {
+        "name": "घुले",
+        "naav": false,
+        "fuzzy": false
+      },
+      {
+        "name": "देवधर",
+        "naav": false,
+        "fuzzy": false
+      },
+      {
+        "name": "गुजर",
+        "naav": true,
+        "fuzzy": true
+      },
+      {
+        "name": "लिंगरस",
+        "naav": false,
+        "fuzzy": false
+      },
+      {
+        "name": "चंदरस",
+        "naav": true,
+        "fuzzy": false
+      },
+      {
+        "name": "भिडे",
+        "naav": true,
+        "fuzzy": true
+      },
+      {
+        "name": "आपटे",
+        "naav": false,
+        "fuzzy": false
+      },
+      {
+        "name": "दलवी",
+        "naav": true,
+        "fuzzy": true
+      },
+      {
+        "name": "पेडांबकर",
+        "naav": true,
+        "fuzzy": true
+      },
+      {
+        "name": "बडकर",
+        "naav": true,
+        "fuzzy": true
+      },
+      {
+        "name": "पिसाल",
+        "naav": true,
+        "fuzzy": true
+      },
+      {
+        "name": "नलवड",
+        "naav": true,
+        "fuzzy": true
+      },
+      {
+        "name": "मांडरे",
+        "naav": true,
+        "fuzzy": true
+      },
+      {
+        "name": "बैलभोर",
+        "naav": true,
+        "fuzzy": true
+      },
+      {
+        "name": "जोसी",
+        "naav": true,
+        "fuzzy": true
+      },
+      {
+        "name": "जोशी",
+        "naav": false,
+        "fuzzy": false
+      },
+      {
+        "name": "आगाशे",
+        "naav": true,
+        "fuzzy": true
+      },
+      {
+        "name": "पारसनीस",
+        "naav": true,
+        "fuzzy": false
+      },
+      {
+        "name": "डेगले",
+        "naav": true,
+        "fuzzy": false
+      },
+      {
+        "name": "रास्ते",
+        "naav": false,
+        "fuzzy": false
+      },
+      {
+        "name": "मेहेंदळे",
+        "naav": true,
+        "fuzzy": true
+      },
+      {
+        "name": "पोतदार",
+        "naav": true,
+        "fuzzy": true
+      },
+      {
+        "name": "डुबल",
+        "naav": true,
+        "fuzzy": true
+      },
+      {
+        "name": "मुढे",
+        "naav": false,
+        "fuzzy": false
+      },
+      {
+        "name": "खाडेकर",
+        "naav": true,
+        "fuzzy": true
+      },
+      {
+        "name": "पाणसारा",
+        "naav": true,
+        "fuzzy": true
+      },
+      {
+        "name": "ब्रह्मे",
+        "naav": false,
+        "fuzzy": false
+      },
+      {
+        "name": "ओकबोटे",
+        "naav": true,
+        "fuzzy": true
+      },
+      {
+        "name": "येकबोटे",
+        "naav": true,
+        "fuzzy": true
+      },
+      {
+        "name": "जोहार",
+        "naav": false,
+        "fuzzy": false
+      },
+      {
+        "name": "सावंत",
+        "naav": false,
+        "fuzzy": false
+      },
+      {
+        "name": "कचेस्वर",
+        "naav": true,
+        "fuzzy": true
+      },
+      {
+        "name": "सिधेश्वर",
+        "naav": true,
+        "fuzzy": true
+      },
+      {
+        "name": "चिमणाजी",
+        "naav": true,
+        "fuzzy": true
+      },
+      {
+        "name": "त्रिंबकजी",
+        "naav": true,
+        "fuzzy": false
+      },
+      {
+        "name": "रघुनाथ",
+        "naav": true,
+        "fuzzy": true
+      },
+      {
+        "name": "गंगाधर",
+        "naav": true,
+        "fuzzy": true
+      },
+      {
+        "name": "भास्कर",
+        "naav": false,
+        "fuzzy": false
+      },
+      {
+        "name": "नारायेण",
+        "naav": true,
+        "fuzzy": true
+      },
+      {
+        "name": "नारायण",
+        "naav": true,
+        "fuzzy": true
+      },
+      {
+        "name": "जनार्दन",
+        "naav": true,
+        "fuzzy": true
+      },
+      {
+        "name": "कुमाजी",
+        "naav": false,
+        "fuzzy": false
+      },
+      {
+        "name": "कोंडाजी",
+        "naav": true,
+        "fuzzy": true
+      },
+      {
+        "name": "मल्हार",
+        "naav": true,
+        "fuzzy": true
+      },
+      {
+        "name": "पातजी",
+        "naav": false,
+        "fuzzy": false
+      },
+      {
+        "name": "हासाजी",
+        "naav": true,
+        "fuzzy": true
+      },
+      {
+        "name": "बापुजी",
+        "naav": true,
+        "fuzzy": true
+      },
+      {
+        "name": "बळवंतराव",
+        "naav": true,
+        "fuzzy": true
+      },
+      {
+        "name": "माधवराव",
+        "naav": true,
+        "fuzzy": true
+      },
+      {
+        "name": "बालाजी",
+        "naav": true,
+        "fuzzy": true
+      },
+      {
+        "name": "बाजीराव",
+        "naav": true,
+        "fuzzy": true
+      },
+      {
+        "name": "सदासिव",
+        "naav": false,
+        "fuzzy": false
+      },
+      {
+        "name": "भिकाजी",
+        "naav": true,
+        "fuzzy": true
+      },
+      {
+        "name": "लिंगोजी",
+        "naav": false,
+        "fuzzy": false
+      },
+      {
+        "name": "गिरमाजी",
+        "naav": true,
+        "fuzzy": true
+      },
+      {
+        "name": "नरसिंगराव",
+        "naav": true,
+        "fuzzy": true
+      },
+      {
+        "name": "जिवाजी",
+        "naav": true,
+        "fuzzy": true
+      },
+      {
+        "name": "हिरोजी",
+        "naav": true,
+        "fuzzy": true
+      },
+      {
+        "name": "अंताजीराव",
+        "naav": true,
+        "fuzzy": true
+      },
+      {
+        "name": "धोंडजीराव",
+        "naav": true,
+        "fuzzy": true
+      },
+      {
+        "name": "रामचंद्र",
+        "naav": true,
+        "fuzzy": true
+      },
+      {
+        "name": "बलवंतराव",
+        "naav": true,
+        "fuzzy": true
+      },
+      {
+        "name": "दामोदर",
+        "naav": false,
+        "fuzzy": false
+      },
+      {
+        "name": "तिमाजीराव",
+        "naav": true,
+        "fuzzy": false
+      },
+      {
+        "name": "कान्होजी",
+        "naav": true,
+        "fuzzy": true
+      },
+      {
+        "name": "कृष्णाजी",
+        "naav": true,
+        "fuzzy": true
+      },
+      {
+        "name": "कावजी",
+        "naav": true,
+        "fuzzy": true
+      },
+      {
+        "name": "आबाजी",
+        "naav": true,
+        "fuzzy": true
+      },
+      {
+        "name": "वामनराव",
+        "naav": true,
+        "fuzzy": true
+      },
+      {
+        "name": "सुभानजी",
+        "naav": true,
+        "fuzzy": true
+      },
+      {
+        "name": "दौलतराव",
+        "naav": true,
+        "fuzzy": true
+      },
+      {
+        "name": "रामसेटी",
+        "naav": false,
+        "fuzzy": false
+      },
+      {
+        "name": "जानोजी",
+        "naav": true,
+        "fuzzy": true
+      },
+      {
+        "name": "जुलपुकारखान",
+        "naav": true,
+        "fuzzy": true
+      },
+      {
+        "name": "ईतकादखान",
+        "naav": true,
+        "fuzzy": true
+      },
+      {
+        "name": "सिवाजी",
+        "naav": true,
+        "fuzzy": true
+      },
+      {
+        "name": "शाहाजी",
+        "naav": true,
+        "fuzzy": true
+      },
+      {
+        "name": "परशराम",
+        "naav": true,
+        "fuzzy": true
+      },
+      {
+        "name": "वामनाजी",
+        "naav": true,
+        "fuzzy": true
+      },
+      {
+        "name": "धरणीधर",
+        "naav": true,
+        "fuzzy": true
+      },
+      {
+        "name": "दादाजी",
+        "naav": true,
+        "fuzzy": true
+      },
+      {
+        "name": "तुकोजी",
+        "naav": true,
+        "fuzzy": true
+      },
+      {
+        "name": "मोराजी",
+        "naav": true,
+        "fuzzy": true
+      },
+      {
+        "name": "तुलाजी",
+        "naav": true,
+        "fuzzy": true
+      },
+      {
+        "name": "प्रल्हाद",
+        "naav": false,
+        "fuzzy": false
+      },
+      {
+        "name": "खंडेराव",
+        "naav": false,
+        "fuzzy": false
+      },
+      {
+        "name": "चिंतामण",
+        "naav": false,
+        "fuzzy": false
+      },
+      {
+        "name": "बालोजी",
+        "naav": true,
+        "fuzzy": true
+      },
+      {
+        "name": "नीलकंठ",
+        "naav": false,
+        "fuzzy": false
+      },
+      {
+        "name": "पाताजी",
+        "naav": false,
+        "fuzzy": false
+      },
+      {
+        "name": "दत्तो",
+        "naav": false,
+        "fuzzy": false
+      },
+      {
+        "name": "भवानराव",
+        "naav": true,
+        "fuzzy": true
+      },
+      {
+        "name": "श्रीनिवासराव",
+        "naav": true,
+        "fuzzy": true
+      },
+      {
+        "name": "बाळाशास्त्री",
+        "naav": true,
+        "fuzzy": true
+      },
+      {
+        "name": "वासुदेवराव",
+        "naav": false,
+        "fuzzy": false
+      },
+      {
+        "name": "यशवंतराव",
+        "naav": true,
+        "fuzzy": true
+      },
+      {
+        "name": "लखमनसिग",
+        "naav": true,
+        "fuzzy": false
+      },
+      {
+        "name": "अबजलखान",
+        "naav": false,
+        "fuzzy": false
+      },
+      {
+        "name": "गंभीरराऊ",
+        "naav": true,
+        "fuzzy": true
+      },
+      {
+        "name": "नारायणराव",
+        "naav": true,
+        "fuzzy": true
+      },
+      {
+        "name": "भास्करभट",
+        "naav": true,
+        "fuzzy": true
+      }
     ]
   },
   "all": {
@@ -222,6 +1400,648 @@
     "leadOverFuzzy90": [
       0.024606103745219918,
       0.08802713387044332
+    ],
+    "tried": [
+      {
+        "name": "नगरकर",
+        "naav": true,
+        "fuzzy": true
+      },
+      {
+        "name": "निंबालकर",
+        "naav": true,
+        "fuzzy": true
+      },
+      {
+        "name": "जेधे",
+        "naav": true,
+        "fuzzy": true
+      },
+      {
+        "name": "मोरे",
+        "naav": true,
+        "fuzzy": true
+      },
+      {
+        "name": "बादल",
+        "naav": true,
+        "fuzzy": true
+      },
+      {
+        "name": "घुले",
+        "naav": false,
+        "fuzzy": false
+      },
+      {
+        "name": "देवधर",
+        "naav": false,
+        "fuzzy": false
+      },
+      {
+        "name": "गुजर",
+        "naav": true,
+        "fuzzy": true
+      },
+      {
+        "name": "लिंगरस",
+        "naav": false,
+        "fuzzy": false
+      },
+      {
+        "name": "चंदरस",
+        "naav": true,
+        "fuzzy": false
+      },
+      {
+        "name": "भिडे",
+        "naav": true,
+        "fuzzy": true
+      },
+      {
+        "name": "आपटे",
+        "naav": false,
+        "fuzzy": false
+      },
+      {
+        "name": "दलवी",
+        "naav": true,
+        "fuzzy": true
+      },
+      {
+        "name": "पेडांबकर",
+        "naav": true,
+        "fuzzy": true
+      },
+      {
+        "name": "बडकर",
+        "naav": true,
+        "fuzzy": true
+      },
+      {
+        "name": "पिसाल",
+        "naav": true,
+        "fuzzy": true
+      },
+      {
+        "name": "नलवड",
+        "naav": true,
+        "fuzzy": true
+      },
+      {
+        "name": "मांडरे",
+        "naav": true,
+        "fuzzy": true
+      },
+      {
+        "name": "बैलभोर",
+        "naav": true,
+        "fuzzy": true
+      },
+      {
+        "name": "जोसी",
+        "naav": true,
+        "fuzzy": true
+      },
+      {
+        "name": "जोशी",
+        "naav": false,
+        "fuzzy": false
+      },
+      {
+        "name": "आगाशे",
+        "naav": true,
+        "fuzzy": true
+      },
+      {
+        "name": "पारसनीस",
+        "naav": true,
+        "fuzzy": false
+      },
+      {
+        "name": "डेगले",
+        "naav": true,
+        "fuzzy": false
+      },
+      {
+        "name": "रास्ते",
+        "naav": false,
+        "fuzzy": false
+      },
+      {
+        "name": "मेहेंदळे",
+        "naav": true,
+        "fuzzy": true
+      },
+      {
+        "name": "पोतदार",
+        "naav": true,
+        "fuzzy": true
+      },
+      {
+        "name": "डुबल",
+        "naav": true,
+        "fuzzy": true
+      },
+      {
+        "name": "मुढे",
+        "naav": false,
+        "fuzzy": false
+      },
+      {
+        "name": "खाडेकर",
+        "naav": true,
+        "fuzzy": true
+      },
+      {
+        "name": "पाणसारा",
+        "naav": true,
+        "fuzzy": true
+      },
+      {
+        "name": "ब्रह्मे",
+        "naav": false,
+        "fuzzy": false
+      },
+      {
+        "name": "ओकबोटे",
+        "naav": true,
+        "fuzzy": true
+      },
+      {
+        "name": "येकबोटे",
+        "naav": true,
+        "fuzzy": true
+      },
+      {
+        "name": "जोहार",
+        "naav": false,
+        "fuzzy": false
+      },
+      {
+        "name": "सावंत",
+        "naav": false,
+        "fuzzy": false
+      },
+      {
+        "name": "कचेस्वर",
+        "naav": true,
+        "fuzzy": true
+      },
+      {
+        "name": "सिधेश्वर",
+        "naav": true,
+        "fuzzy": true
+      },
+      {
+        "name": "चिमणाजी",
+        "naav": true,
+        "fuzzy": true
+      },
+      {
+        "name": "त्रिंबकजी",
+        "naav": true,
+        "fuzzy": false
+      },
+      {
+        "name": "रघुनाथ",
+        "naav": true,
+        "fuzzy": true
+      },
+      {
+        "name": "गंगाधर",
+        "naav": true,
+        "fuzzy": true
+      },
+      {
+        "name": "भास्कर",
+        "naav": false,
+        "fuzzy": false
+      },
+      {
+        "name": "नारायेण",
+        "naav": true,
+        "fuzzy": true
+      },
+      {
+        "name": "नारायण",
+        "naav": true,
+        "fuzzy": true
+      },
+      {
+        "name": "जनार्दन",
+        "naav": true,
+        "fuzzy": true
+      },
+      {
+        "name": "कुमाजी",
+        "naav": false,
+        "fuzzy": false
+      },
+      {
+        "name": "कोंडाजी",
+        "naav": true,
+        "fuzzy": true
+      },
+      {
+        "name": "मल्हार",
+        "naav": true,
+        "fuzzy": true
+      },
+      {
+        "name": "पातजी",
+        "naav": false,
+        "fuzzy": false
+      },
+      {
+        "name": "हासाजी",
+        "naav": true,
+        "fuzzy": true
+      },
+      {
+        "name": "बापुजी",
+        "naav": true,
+        "fuzzy": true
+      },
+      {
+        "name": "बळवंतराव",
+        "naav": true,
+        "fuzzy": true
+      },
+      {
+        "name": "माधवराव",
+        "naav": true,
+        "fuzzy": true
+      },
+      {
+        "name": "बालाजी",
+        "naav": true,
+        "fuzzy": true
+      },
+      {
+        "name": "बाजीराव",
+        "naav": true,
+        "fuzzy": true
+      },
+      {
+        "name": "सदासिव",
+        "naav": false,
+        "fuzzy": false
+      },
+      {
+        "name": "भिकाजी",
+        "naav": true,
+        "fuzzy": true
+      },
+      {
+        "name": "लिंगोजी",
+        "naav": false,
+        "fuzzy": false
+      },
+      {
+        "name": "गिरमाजी",
+        "naav": true,
+        "fuzzy": true
+      },
+      {
+        "name": "नरसिंगराव",
+        "naav": true,
+        "fuzzy": true
+      },
+      {
+        "name": "जिवाजी",
+        "naav": true,
+        "fuzzy": true
+      },
+      {
+        "name": "हिरोजी",
+        "naav": true,
+        "fuzzy": true
+      },
+      {
+        "name": "अंताजीराव",
+        "naav": true,
+        "fuzzy": true
+      },
+      {
+        "name": "धोंडजीराव",
+        "naav": true,
+        "fuzzy": true
+      },
+      {
+        "name": "रामचंद्र",
+        "naav": true,
+        "fuzzy": true
+      },
+      {
+        "name": "बलवंतराव",
+        "naav": true,
+        "fuzzy": true
+      },
+      {
+        "name": "दामोदर",
+        "naav": false,
+        "fuzzy": false
+      },
+      {
+        "name": "तिमाजीराव",
+        "naav": true,
+        "fuzzy": false
+      },
+      {
+        "name": "कान्होजी",
+        "naav": true,
+        "fuzzy": true
+      },
+      {
+        "name": "कृष्णाजी",
+        "naav": true,
+        "fuzzy": true
+      },
+      {
+        "name": "कावजी",
+        "naav": true,
+        "fuzzy": true
+      },
+      {
+        "name": "आबाजी",
+        "naav": true,
+        "fuzzy": true
+      },
+      {
+        "name": "वामनराव",
+        "naav": true,
+        "fuzzy": true
+      },
+      {
+        "name": "सुभानजी",
+        "naav": true,
+        "fuzzy": true
+      },
+      {
+        "name": "दौलतराव",
+        "naav": true,
+        "fuzzy": true
+      },
+      {
+        "name": "रामसेटी",
+        "naav": false,
+        "fuzzy": false
+      },
+      {
+        "name": "जानोजी",
+        "naav": true,
+        "fuzzy": true
+      },
+      {
+        "name": "जुलपुकारखान",
+        "naav": true,
+        "fuzzy": true
+      },
+      {
+        "name": "ईतकादखान",
+        "naav": true,
+        "fuzzy": true
+      },
+      {
+        "name": "सिवाजी",
+        "naav": true,
+        "fuzzy": true
+      },
+      {
+        "name": "शाहाजी",
+        "naav": true,
+        "fuzzy": true
+      },
+      {
+        "name": "परशराम",
+        "naav": true,
+        "fuzzy": true
+      },
+      {
+        "name": "वामनाजी",
+        "naav": true,
+        "fuzzy": true
+      },
+      {
+        "name": "धरणीधर",
+        "naav": true,
+        "fuzzy": true
+      },
+      {
+        "name": "दादाजी",
+        "naav": true,
+        "fuzzy": true
+      },
+      {
+        "name": "तुकोजी",
+        "naav": true,
+        "fuzzy": true
+      },
+      {
+        "name": "मोराजी",
+        "naav": true,
+        "fuzzy": true
+      },
+      {
+        "name": "तुलाजी",
+        "naav": true,
+        "fuzzy": true
+      },
+      {
+        "name": "प्रल्हाद",
+        "naav": false,
+        "fuzzy": false
+      },
+      {
+        "name": "खंडेराव",
+        "naav": false,
+        "fuzzy": false
+      },
+      {
+        "name": "चिंतामण",
+        "naav": false,
+        "fuzzy": false
+      },
+      {
+        "name": "बालोजी",
+        "naav": true,
+        "fuzzy": true
+      },
+      {
+        "name": "नीलकंठ",
+        "naav": false,
+        "fuzzy": false
+      },
+      {
+        "name": "पाताजी",
+        "naav": false,
+        "fuzzy": false
+      },
+      {
+        "name": "दत्तो",
+        "naav": false,
+        "fuzzy": false
+      },
+      {
+        "name": "भवानराव",
+        "naav": true,
+        "fuzzy": true
+      },
+      {
+        "name": "श्रीनिवासराव",
+        "naav": true,
+        "fuzzy": true
+      },
+      {
+        "name": "बाळाशास्त्री",
+        "naav": true,
+        "fuzzy": true
+      },
+      {
+        "name": "वासुदेवराव",
+        "naav": false,
+        "fuzzy": false
+      },
+      {
+        "name": "यशवंतराव",
+        "naav": true,
+        "fuzzy": true
+      },
+      {
+        "name": "लखमनसिग",
+        "naav": true,
+        "fuzzy": false
+      },
+      {
+        "name": "अबजलखान",
+        "naav": false,
+        "fuzzy": false
+      },
+      {
+        "name": "गंभीरराऊ",
+        "naav": true,
+        "fuzzy": true
+      },
+      {
+        "name": "नारायणराव",
+        "naav": true,
+        "fuzzy": true
+      },
+      {
+        "name": "भास्करभट",
+        "naav": true,
+        "fuzzy": true
+      },
+      {
+        "name": "वसंतगडी",
+        "naav": true,
+        "fuzzy": true
+      },
+      {
+        "name": "चाकण",
+        "naav": false,
+        "fuzzy": false
+      },
+      {
+        "name": "पुणे",
+        "naav": true,
+        "fuzzy": true
+      },
+      {
+        "name": "चिपळोणास",
+        "naav": false,
+        "fuzzy": false
+      },
+      {
+        "name": "पारनेर",
+        "naav": true,
+        "fuzzy": true
+      },
+      {
+        "name": "कान्हूर",
+        "naav": false,
+        "fuzzy": false
+      },
+      {
+        "name": "महाबलेश्वर",
+        "naav": false,
+        "fuzzy": false
+      },
+      {
+        "name": "शेगांव",
+        "naav": true,
+        "fuzzy": true
+      },
+      {
+        "name": "रोहिडा",
+        "naav": false,
+        "fuzzy": false
+      },
+      {
+        "name": "चांडोली",
+        "naav": false,
+        "fuzzy": false
+      },
+      {
+        "name": "नेवांसे",
+        "naav": true,
+        "fuzzy": true
+      },
+      {
+        "name": "जमखडी",
+        "naav": false,
+        "fuzzy": false
+      },
+      {
+        "name": "कुडाळ",
+        "naav": true,
+        "fuzzy": true
+      },
+      {
+        "name": "पंढरपुराकडे",
+        "naav": true,
+        "fuzzy": true
+      },
+      {
+        "name": "रत्नांगिरीस",
+        "naav": true,
+        "fuzzy": true
+      },
+      {
+        "name": "राजापूर",
+        "naav": true,
+        "fuzzy": false
+      },
+      {
+        "name": "विजापूरचे",
+        "naav": true,
+        "fuzzy": true
+      },
+      {
+        "name": "जळगांव",
+        "naav": true,
+        "fuzzy": true
+      },
+      {
+        "name": "मावळ",
+        "naav": true,
+        "fuzzy": true
+      },
+      {
+        "name": "धारवाड",
+        "naav": false,
+        "fuzzy": false
+      },
+      {
+        "name": "औंध",
+        "naav": false,
+        "fuzzy": false
+      },
+      {
+        "name": "चहोली",
+        "naav": false,
+        "fuzzy": false
+      }
     ]
   }
 }

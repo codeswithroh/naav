@@ -33,7 +33,7 @@ export const Detail = ({ finding, name, onClose }: { finding: Finding; name: str
           {name && (
             <header>
               <h2 style={{ fontWeight: 150 + Math.round(finding.chance * 650) }}>{name}</h2>
-              <p><strong>{VERDICTS[verdict].label}, {Math.round(finding.chance * 100)}%.</strong> {VERDICTS[verdict].advice}</p>
+              <p><strong>{VERDICTS[verdict].label}, {Math.round(finding.chance * 100)}%.</strong> {VERDICTS[verdict].advice}{shown && ' The circle is an estimate, so look a few letters either side.'}</p>
             </header>
           )}
           <p className="reading" lang="mr">

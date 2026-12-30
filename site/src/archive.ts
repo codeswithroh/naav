@@ -8,7 +8,20 @@ interface Passage extends Page {
   fold: number
 }
 
+interface Score {
+  hit: Record<string, number>
+}
+
+export interface Results {
+  passages: number
+  exact: Score
+  fuzzy: Score
+  naav: Score
+  tried: { name: string; naav: boolean; fuzzy: boolean }[]
+}
+
 interface Archive {
+  results: Results
   channels: ChannelData[]
   calibration: Calibration
   spellings: SpellingModel
@@ -30,6 +43,7 @@ const archive = data as unknown as Archive
 const channels = archive.channels.map(createChannel)
 const prepared = archive.pages.map(page => ({ passage: page, page: preparePage(page) }))
 
+export const results = archive.results
 export const passages = archive.pages
 export const suggestions = archive.suggestions
 
@@ -66,7 +80,7 @@ export const find = (name: string): Finding[] => {
       passage,
       chance: value,
       verdict: verdictOf(value),
-      boxes: locate(hit.span, letters(text).length, passage.lines),
+      boxes: locate(hit.span, letters(text), passage.lines),
       reading: cut(text, hit.span.start, hit.span.end),
     }
   })
